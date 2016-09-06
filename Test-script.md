@@ -22,4 +22,6 @@ cargo build --release --example evolve
 cargo run --release ../moonlander-ast-rust/target/release/examples/evolve
 ```
 
-6. Open `localhost:8080` in the browser and start a run of evolutions. Check that programs perform accordingly.
+6. Open `localhost:8080` in the browser and start a run of evolutions. Check that programs perform correctly.
+
+7. Check that `flymetothemoon.pdf` is presented among the extracted files.
