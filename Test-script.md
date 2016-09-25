@@ -24,4 +24,12 @@ cargo run --release ../moonlander-ast-rust/target/release/examples/
 
 6. Open `localhost:8080` in the browser and start a run of evolutions. Check that programs perform correctly.
 
+7. Move over to `nadezhda` and run
+
+```shell
+cargo run 5 100
+```
+
+It should find a source of food, with a program with a net result of 5 steps forward.
+
 7. Check that `flymetothemoon.pdf` is presented among the extracted files.
