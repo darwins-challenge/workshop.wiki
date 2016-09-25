@@ -19,7 +19,7 @@ cargo build --release --example evolve
 5. Move over to `moonlander-visualisation` and run it
 
 ```shell
-cargo run --release ../moonlander-ast-rust/target/release/examples/evolve
+cargo run --release ../moonlander-ast-rust/target/release/examples/
 ```
 
 6. Open `localhost:8080` in the browser and start a run of evolutions. Check that programs perform correctly.
